@@ -5,7 +5,7 @@ defmodule Flix.MixProject do
     [
       app: :flix,
       version: "0.1.0",
-      elixir: "~> 1.16.2",
+      elixir: "~> 1.19.5",
       elixirc_paths: elixirc_paths(Mix.env()),
       compilers: [:gettext] ++ Mix.compilers(),
       start_permanent: Mix.env() == :prod,
@@ -69,8 +69,7 @@ defmodule Flix.MixProject do
       {:ex_parameterize, "~> 1.0"},
       {:bamboo, "~> 2.1.0"},
       {:bamboo_phoenix, "~> 1.0"},
-      {:credo, "~> 1.7.5", only: [:dev, :test], runtime: false},
-      {:mix_test_watch, "~> 1.1.2", only: [:dev, :test], runtime: false}
+      {:credo, "~> 1.7.18", only: [:dev, :test], runtime: false}
     ]
   end
 
